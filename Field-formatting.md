@@ -1,4 +1,4 @@
-Apart from the first field, each field must have a prefix to indicate to the program which field to add text into. The prefix is just a colon (":") added onto the field name. For example:
+Apart from the first field, each field must have a prefix to indicate to the program which field to add text into. The prefix is a colon (":") added onto the field name. For example:
 
 <pre>
 START
