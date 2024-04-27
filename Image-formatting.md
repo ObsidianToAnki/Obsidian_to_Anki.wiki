@@ -1,7 +1,7 @@
 # All users
 ## Web-hosted images
 
-Do `![alt-text](image_url)`. You'll want to do 'copy image address' on the image, and use that for the image url.
+Do `![alt-text](image_url)`. You will want to do 'copy image address' on the image, and use that for the image url.
 
 # Python Script users
 ## Local images
