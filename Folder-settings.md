@@ -1,5 +1,5 @@
 
-This is **Obsidian plugin only**.
+This is for the **Obsidian plugin only**.
 
 # Folder deck
 
