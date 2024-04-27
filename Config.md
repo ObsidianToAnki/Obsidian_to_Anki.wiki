@@ -2,7 +2,7 @@
 
 Section for setting default parameters of the script:
 ## All users
-* Tag - the default tag added to every card produced by this script.
+* Tag - the default tag added to every card produced by this script
 * Deck - the default deck every card produced by this script goes into. Overridden by TARGET DECK (see [syntax](#syntax))
 * CurlyCloze - explained in [[Cloze-formatting]]
 * GUI - allows you to enable/disable the GUI of the script. See [[Command line usage]]
