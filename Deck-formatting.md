@@ -1,4 +1,4 @@
-Anywhere within the file, format the deck that you want the notes to go into as follows:
+Anywhere within the file, format the deck that you want the notes to go into as:
 
 <pre>
 {Target Deck Line}
