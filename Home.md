@@ -26,6 +26,6 @@ You may also be interested in the [[History of script development]].
 * **[[Frozen Fields]]**
 * **Skipping over previously scanned and unchanged files** - should be useful for large vaults! See [[Data file]].
 * **[[Obsidian Integration]]**
-* **[[Regex]]** - Using **regular expressions**, add custom syntax to generate **notes that make sense for you.**. Note that **all custom syntax is off by default**, and must be programmed into the script via the config file - see [[Regex]] for instructions.
+* **[[Regex]]** - Using **regular expressions**, add custom syntax to generate **notes that make sense for you.** Note that **all custom syntax is off by default**, and must be programmed into the script via the config file - see [[Regex]] for instructions.
 
 By default, the script adds to the current profile in Anki - you need to switch profiles in Anki to add to another profile.
